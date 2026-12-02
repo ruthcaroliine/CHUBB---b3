@@ -1,0 +1,1 @@
+min balance 10000
