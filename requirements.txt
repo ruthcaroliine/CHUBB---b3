@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 min balance 5000
+=======
+min balance 10000
+>>>>>>> feature-updated-balance
