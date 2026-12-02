@@ -1,0 +1,4 @@
+feature: fund transfer
+NEFT transfer
+RIGS transfer
+IMPS transfer
